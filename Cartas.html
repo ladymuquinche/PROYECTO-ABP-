@@ -1,0 +1,617 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cartas Navide&ntilde;as - Tercero de Bachillerato</title>
+<link rel="icon" type="image/jpeg" href="logo.jpeg">
+<link rel="stylesheet" href="estilos.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.pagina-cartas {
+    font-family: 'Montserrat', sans-serif;
+    background: #FFFFFF;
+    color: #000000;
+}
+
+.cabecera-navidad {
+    background: #800020;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px 15px;
+    border-bottom: 5px solid #D6B45B;
+}
+
+.cabecera-navidad h2 {
+    font-size: 29px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    color: #FFFFFF;
+}
+
+.cabecera-navidad p {
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+.coordinacion {
+    max-width: 850px;
+    margin: 25px auto 0;
+    padding: 15px;
+    background: #68001B;
+    border: 2px solid #D6B45B;
+    border-radius: 10px;
+}
+
+.coordinacion span {
+    display: block;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.coordinacion strong {
+    color: #FFFFFF;
+    font-size: 19px;
+}
+
+.introduccion {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.introduccion h2 {
+    color: #000000;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.introduccion p {
+    color: #000000;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.etiqueta {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 9px 18px;
+    background: #800020;
+    color: #FFFFFF;
+    border: 1px solid #D6B45B;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.seccion {
+    max-width: 1250px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.titulo-seccion {
+    background: #800020;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 24px 15px;
+    border-bottom: 4px solid #D6B45B;
+    border-radius: 9px 9px 0 0;
+}
+
+.titulo-seccion h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+    color: #FFFFFF;
+}
+
+.titulo-seccion p {
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.tarjeta {
+    background: #FFFFFF;
+    border: 2px solid #D6B45B;
+    border-radius: 12px;
+    padding: 8px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(104, 0, 27, 0.12);
+    transition: transform 0.3s;
+    min-width: 0;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 7px;
+    display: block;
+    background: #F5F0E9;
+}
+
+.tarjeta h3 {
+    color: #000000;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.5;
+    margin: 12px 3px 7px;
+}
+
+.tarjeta .cargo {
+    color: #000000;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.tarjeta .estudiante {
+    color: #000000;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+.numero {
+    display: inline-block;
+    background: #800020;
+    color: #FFFFFF;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 10px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.tarjeta.destacada {
+    background: #FFF9EC;
+    border: 4px solid #800020;
+    box-shadow: 0 5px 18px rgba(128, 0, 32, 0.22);
+}
+
+.tarjeta.destacada h3 {
+    font-size: 15px;
+    color: #000000;
+}
+
+.tarjeta.destacada .cargo {
+    display: inline-block;
+    background: #800020;
+    color: #FFFFFF;
+    padding: 6px 10px;
+    border-radius: 15px;
+}
+
+.tarjeta.destacada .estudiante {
+    color: #000000;
+}
+
+.tarjeta.destacada .numero {
+    background: #D6B45B;
+    color: #000000;
+}
+
+.separador {
+    width: 100px;
+    height: 3px;
+    background: #D6B45B;
+    margin: 50px auto;
+}
+
+.mensaje-final {
+    max-width: 900px;
+    margin: 45px auto;
+    padding: 25px;
+    background: #800020;
+    border: 3px solid #D6B45B;
+    border-radius: 12px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.mensaje-final h2 {
+    color: #FFFFFF;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.mensaje-final p {
+    color: #FFFFFF;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.pie-navidad {
+    background: #68001B;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 23px 15px;
+    border-top: 4px solid #D6B45B;
+}
+
+.pie-navidad h3 {
+    color: #FFFFFF;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.pie-navidad p {
+    color: #FFFFFF;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+@media (max-width: 950px) {
+    .galeria {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .cabecera-navidad h2 {
+        font-size: 21px;
+    }
+
+    .titulo-seccion h2 {
+        font-size: 20px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .tarjeta img {
+        height: 155px;
+    }
+}
+
+@media (max-width: 380px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body id="cartas">
+<header>
+    <div class="logo-container">
+      <img src="probol.jpg" alt="Logo Unidad Educativa Fiscal Provincia de Bolívar">
+    </div>
+    <h1>Colegio Fiscal Provincia de Bolívar</h1>
+    <p><strong>Unidad Educativa Fiscal Provincia de Bolívar</strong></p>
+    <p>Sauces 5 - Guayaquil</p>
+    <p class="subtitulo">Educación • Valores • Conocimiento</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="virtual.html">Clases Virtuales</a>
+    <a href="eventos.html">Eventos</a>
+    <a href="videos.html">Videos</a>
+    <a href="himno.html">Himno</a>
+    <a href="Galeria.html">Galería</a>
+    <a href="Menu.html">Menú del Bar</a>
+    <a href="cartas.html">Cartas navideñas</a>
+</nav>
+
+<div class="pagina-cartas">
+    <section class="cabecera-navidad">
+        <h2>CARTAS NAVIDE&Ntilde;AS</h2>
+        <p>UNIDAD EDUCATIVA FISCAL &ldquo;PROVINCIA DE BOL&Iacute;VAR&rdquo;</p>
+        <p>TERCERO DE BACHILLERATO</p>
+        <p>INFORM&Aacute;TICA</p>
+        <p>MATUTINA</p>
+
+        <div class="coordinacion">
+            <span>DOCENTE A CARGO DE LA ACTIVIDAD</span>
+            <strong>Ing. Xarla Flores</strong>
+        </div>
+    </section>
+
+    <section class="introduccion">
+        <h2>Una Navidad para compartir</h2>
+        <p>
+            La Navidad es una &eacute;poca especial para expresar nuestros sentimientos,
+            agradecer y compartir con las personas que forman parte de nuestra comunidad
+            educativa. Mediante estas cartas queremos transmitir cari&ntilde;o,
+            gratitud y buenos deseos a nuestros docentes y colaboradores.
+        </p>
+        <div class="etiqueta">UN GESTO DE AGRADECIMIENTO Y CARI&Ntilde;O</div>
+    </section>
+
+    <section class="seccion">
+        <div class="titulo-seccion">
+            <h2>TERCERO DE BACHILLERATO &ldquo;A&rdquo;</h2>
+            <p>INFORM&Aacute;TICA</p>
+        </div>
+
+        <div class="galeria" id="galeriaA"></div>
+    </section>
+
+    <div class="separador"></div>
+
+    <section class="seccion">
+        <div class="titulo-seccion">
+            <h2>TERCERO DE BACHILLERATO &ldquo;B&rdquo;</h2>
+            <p>INFORM&Aacute;TICA</p>
+        </div>
+
+        <div class="galeria" id="galeriaB"></div>
+    </section>
+
+    <section class="mensaje-final">
+        <h2>Un detalle que expresa gratitud</h2>
+        <p>
+            Cada carta representa un peque&ntilde;o gesto de agradecimiento y
+            reconocimiento hacia quienes nos acompa&ntilde;an en nuestra formaci&oacute;n.
+            Que esta Navidad est&eacute; llena de alegr&iacute;a, uni&oacute;n y momentos especiales.
+        </p>
+    </section>
+
+    <footer class="pie-navidad">
+        <h3>UNIDAD EDUCATIVA FISCAL &ldquo;PROVINCIA DE BOL&Iacute;VAR&rdquo;</h3>
+        <p>TERCERO DE BACHILLERATO &ldquo;A&rdquo; Y &ldquo;B&rdquo; INFORM&Aacute;TICA</p>
+        <p>UNA ACTIVIDAD COORDINADA POR LA ING. XARLA FLORES.</p>
+    </footer>
+</div>
+
+<script>
+const destinatariosA = [
+    {
+        docente:"Dra. M&oacute;nica Le&oacute;n Celi",
+        cargo:"Rectora",
+        estudiante:"CEPEDA SCARLETT",
+        foto:"Cepeda.jpeg"
+    },
+    {
+        docente:"Mgtr. Edith Vega",
+        cargo:"Vicerrectora",
+        estudiante:"PISCO ANGELINE",
+        foto:"Pisco.jpeg"
+    },
+    {
+        docente:"Lcda. Katy de la A",
+        cargo:"Docente",
+        estudiante:"CAMPOS CELIA",
+        foto:"Campos.jpeg"
+    },
+    {
+        docente:"Mgtr. Mario Escalante",
+        cargo:"Docente",
+        estudiante:"COLOMA KEYLA",
+        foto:"Coloma.jpeg"
+    },
+    {
+        docente:"Mgtr. Steven Tobar",
+        cargo:"Docente",
+        estudiante:"VARGAS XIOMARA",
+        foto:"Vargas.jpeg"
+    },
+    {
+        docente:"Mgtr. Adriana Viteri",
+        cargo:"Docente",
+        estudiante:"VALENCIA ELIAS",
+        foto:"Valencia.jpeg"
+    },
+    {
+        docente:"Guardia de la instituci&oacute;n",
+        cargo:"Guardia",
+        estudiante:"LEON HAZIEL",
+        foto:"Leon.jpeg"
+    },
+    {
+        docente:"Guardia de la instituci&oacute;n",
+        cargo:"Guardia",
+        estudiante:"CEPEDA SCARLETT",
+        foto:"mujer.jpeg"
+    }
+];
+
+const destinatariosB = [
+    {
+        docente:"Mgtr. Javier Ch&aacute;vez",
+        cargo:"Inspector",
+        estudiante:"CARRION MARCOS",
+        foto:"Carrion.jpeg"
+    },
+    {
+        docente:"Lcda. Leonor Arriaga",
+        cargo:"Docente",
+        estudiante:"LARROSA DIDDIER",
+        foto:"Larrosa.jpeg"
+    },
+    {
+        docente:"Mgtr. Viviana Barzallo",
+        cargo:"Docente",
+        estudiante:"ORDO&Ntilde;EZ MADELEINE",
+        foto:"Ordonez.jpeg"
+    },
+    {
+        docente:"Lcda. &Aacute;ngela Cayambe",
+        cargo:"Docente",
+        estudiante:"VITERI MATHIUS",
+        foto:"Viteri.jpeg"
+    },
+    {
+        docente:"Mgtr. Diana Carranza",
+        cargo:"Docente",
+        estudiante:"SANCHEZ ARIANNA",
+        foto:"Sanchez_Arianna.jpeg"
+    },
+    {
+        docente:"Ing. Xarla Flores",
+        cargo:"Docente a cargo",
+        estudiante:"MUQUINCHE LADY",
+        foto:"Muquinche_Xarla.jpeg",
+        destacada:true
+    },
+    {
+        docente:"Mgtr. H&eacute;ctor Mart&iacute;nez",
+        cargo:"Docente",
+        estudiante:"YUGSI JONATHAN",
+        foto:"Yugsi.jpeg"
+    },
+    {
+        docente:"Mgtr. Adriana Naranjo",
+        cargo:"Docente",
+        estudiante:"CAICEDO SUSAN",
+        foto:"Caicedo.jpeg"
+    },
+    {
+        docente:"Mgtr. Lizeth Naranjo",
+        cargo:"Docente",
+        estudiante:"ARMIJOS JUSTIN",
+        foto:"Armijos.jpeg"
+    },
+    {
+        docente:"Mgtr. Miguel Padilla",
+        cargo:"Docente",
+        estudiante:"MARI&Ntilde;O AISHA",
+        foto:"Marino.jpeg"
+    },
+    {
+        docente:"Ing. Jessica Ramos",
+        cargo:"Docente",
+        estudiante:"TOURIZ MATHIAS",
+        foto:"Touriz.jpeg"
+    },
+    {
+        docente:"Mgtr. Solange Rend&oacute;n",
+        cargo:"Docente",
+        estudiante:"TUMBACO VICTOR",
+        foto:"Tumbaco_Solange.jpeg"
+    },
+    {
+        docente:"Mgtr. Blanca Rosado",
+        cargo:"Docente",
+        estudiante:"MACIAS JAHIR",
+        foto:"Macias.jpeg"
+    },
+    {
+        docente:"Lcda. Sonia Romero",
+        cargo:"Docente",
+        estudiante:"RODRIGUEZ DYLAN",
+        foto:"Rodriguez.jpeg"
+    },
+    {
+        docente:"Lcda. Nelly Ruiz",
+        cargo:"Docente",
+        estudiante:"Pinoargotti Natasha",
+        foto:"Pinoargotti.jpeg"
+    },
+    {
+        docente:"Mgtr. Gabriela Sa&aacute;",
+        cargo:"Docente",
+        estudiante:"VELIZ ASHLY",
+        foto:"Veliz.jpeg"
+    },
+    {
+        docente:"Mgtr. Kristell S&aacute;nchez",
+        cargo:"Docente",
+        estudiante:"JIMENEZ MARIA",
+        foto:"Jimenez.jpeg"
+    },
+    {
+        docente:"Ing. Jos&eacute; Luis Scotland",
+        cargo:"Docente",
+        estudiante:"ROMERO FRANSHEKA",
+        foto:"Romero.jpeg"
+    },
+    {
+        docente:"Lcda. Jarira Villafuerte",
+        cargo:"Docente",
+        estudiante:"Muquinche Lady",
+        foto:"Lady.jpeg"
+    },
+    {
+        docente:"Lcdo. Manuel Villac&iacute;s",
+        cargo:"Docente",
+        estudiante:"BATALLAS JONATHAN",
+        foto:"Batallas.jpeg"
+    },
+    {
+        docente:"Brenda",
+        cargo:"DECE",
+        estudiante:"GARCES GENESIS",
+        foto:"Garces.jpeg"
+    },
+    {
+        docente:"David",
+        cargo:"DECE",
+        estudiante:"VANEGAS TYRA",
+        foto:"Vanegas.jpeg"
+    },
+    {
+        docente:"Emily",
+        cargo:"DECE",
+        estudiante:"MUQUINCHE LADY",
+        foto:"Muquinche_Emily.jpeg"
+    },
+    {
+        docente:"Guardia de la instituci&oacute;n",
+        cargo:"Guardia",
+        estudiante:"PLUAS LEONARDO",
+        foto:"Pluas.jpeg"
+    }
+];
+
+function crearTarjetas(lista, contenedor) {
+    const galeria = document.getElementById(contenedor);
+
+    lista.forEach((persona, indice) => {
+        const tarjeta = document.createElement("article");
+
+        tarjeta.className = persona.destacada
+            ? "tarjeta destacada"
+            : "tarjeta";
+
+        tarjeta.innerHTML = `
+            <img src="${persona.foto}" alt="Fotograf&iacute;a de ${persona.estudiante}">
+            <h3>${persona.docente}</h3>
+            <p class="cargo">${persona.cargo}</p>
+            <p class="estudiante">${persona.estudiante}</p>
+            <span class="numero">ENTREGA ${indice + 1}</span>
+        `;
+
+        galeria.appendChild(tarjeta);
+    });
+}
+
+crearTarjetas(destinatariosA, "galeriaA");
+crearTarjetas(destinatariosB, "galeriaB");
+</script>
+
+</body>
+</html>

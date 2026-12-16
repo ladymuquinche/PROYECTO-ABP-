@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería Bolivarense</title>
+  <link rel="stylesheet" href="estilos.css">
+
+  <style>
+    .zona-galeria {
+      background-color: #1b263b;
+      padding: 50px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+      font-family: Arial, sans-serif;
+    }
+
+    .zona-galeria h2 {
+      margin: 0;
+      color: #ffffff;
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    .franjas-galeria {
+      display: flex;
+      width: 600px;
+      max-width: 100%;
+      height: 430px;
+    }
+
+    .franjas-galeria img,
+    .franjas-galeria video {
+      width: 0px;
+      flex-grow: 1;
+      height: 100%;
+      object-fit: cover;
+      opacity: .8;
+      transition: .5s ease;
+    }
+
+    .franjas-galeria img:hover,
+    .franjas-galeria video:hover {
+      cursor: crosshair;
+      width: 300px;
+      opacity: 1;
+      filter: contrast(120%);
+    }
+  </style>
+</head>
+ <body id="Galeria">
+  <header>
+    <div class="logo-container">
+      <img src="probol.jpg" alt="Logo Unidad Educativa Fiscal Provincia de Bolívar">
+    </div>
+    <h1> Colegio Fiscal Provincia de Bolívar</h1>
+    <p><strong>Unidad Educativa Fiscal Provincia de Bolívar</strong></p>
+    <p>Sauces 5 - Guayaquil</p>
+    <p class="subtitulo">Educación • Valores • Conocimiento</p>
+  </header>
+
+  <nav>
+    <a href="index.html"> Inicio</a>
+    <a href="virtual.html"> Clases Virtuales</a>
+    <a href="eventos.html"> Eventos</a>
+    <a href="videos.html"> Videos</a>
+    <a href="himno.html"> Himno</a>
+    <a href="Galeria.html"> Galeria</a>
+    <a href="Menu.html"> Menú del Bar</a>
+    <a href="cartas.html"> Cartas navideñas</a>
+  </nav>
+
+  <div class="zona-galeria">
+    <h2>Valores Bolivarenses</h2>
+
+    <section class="franjas-galeria">
+     <video src="video.mp4" autoplay muted loop playsinline></video>
+      <img src="img1.jpg" alt="Imagen 1">
+      <img src="img2.jpg" alt="Imagen 2">
+      <img src="img3.jpg" alt="Imagen 3">
+      <img src="img4.jpg" alt="Imagen 4">
+      <img src="img5.jpg" alt="Imagen 5">
+    </section>
+  </div>
+
+</body>
+</html>
